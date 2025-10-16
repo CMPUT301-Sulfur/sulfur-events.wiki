@@ -10,11 +10,11 @@ Q3) What is blocking you?:
 
 ## Bader:
 
-Q1) What did you do?:
+Q1) What did you do?: Attended lab meeting
 
-Q2) What are you going to do?:
+Q2) What are you going to do?: Read and understand the requirements for Project 2
 
-Q3) What is blocking you?:
+Q3) What is blocking you?: Nothing
 
 ## Adharsh:
 
