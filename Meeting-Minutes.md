@@ -64,11 +64,11 @@ Q3) What is blocking you?:
 
 ## Bader:
 
-Q1) What did you do?:
+Q1) What did you do?: Started working on the Product Backlog.
 
-Q2) What are you going to do?:
+Q2) What are you going to do?: Finished the spreadsheet outlining the Product Backlog and now will convert it into GitHub issues. Will begin working on the CRC cards section after this.
 
-Q3) What is blocking you?:
+Q3) What is blocking you?: Need to finish GitHub issues before working on the CRC cards.
 
 ## Adharsh:
 
