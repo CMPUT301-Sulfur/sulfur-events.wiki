@@ -18,11 +18,11 @@ Q3) What is blocking you?: Nothing
 
 ## Adharsh:
 
-Q1) What did you do?:
+Q1) What did you do?: Attended Lab meeting 
 
-Q2) What are you going to do?:
+Q2) What are you going to do?: Read, Understand, and work on Project 2 requirements
 
-Q3) What is blocking you?:
+Q3) What is blocking you?: Nothing
 
 ## Justin:
 
@@ -72,11 +72,11 @@ Q3) What is blocking you?: Need to finish GitHub issues before working on the CR
 
 ## Adharsh:
 
-Q1) What did you do?:
+Q1) What did you do?: Started working on The UI design for the organizer section 
 
-Q2) What are you going to do?:
+Q2) What are you going to do?: Finish the UI design for the organizer sections 
 
-Q3) What is blocking you?:
+Q3) What is blocking you?: Nothing 
 
 ## Justin:
 
