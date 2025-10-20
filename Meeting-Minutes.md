@@ -2,11 +2,11 @@
 
 ## Aarman:
 
-Q1) What did you do?:
+Q1) What did you do?:  Met our group's TA for the project and got an introduction for what is to be expected of us.
 
-Q2) What are you going to do?:
+Q2) What are you going to do?:  Read the description for Project 2 and begin to divide up the parts
 
-Q3) What is blocking you?:
+Q3) What is blocking you?:  N/A
 
 ## Bader:
 
@@ -56,11 +56,11 @@ Q3) What is blocking you?:
 
 ## Aarman:
 
-Q1) What did you do?:
+Q1) What did you do?:  Got a better understanding for how to submit product backlog and meeting minutes on wiki page. 
 
-Q2) What are you going to do?:
+Q2) What are you going to do?:  Complete product backlog in issues section of GitHub.
 
-Q3) What is blocking you?:
+Q3) What is blocking you?:  Completion of all classes between all stories to complete the CRC cards.
 
 ## Bader:
 
