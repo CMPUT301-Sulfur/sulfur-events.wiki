@@ -3,6 +3,9 @@
 
 <img width="495" height="816" alt="FigmaUIDiagram" src="https://github.com/user-attachments/assets/a9a939d0-a532-4941-a3ae-d5759dce27c2" />
 
+<img width="20904" height="25014" alt="entrant_UI" src="https://github.com/user-attachments/assets/8a6a0260-74c6-4b54-a42a-e756bc9c8099" />
+
+
 Link: https://www.figma.com/design/NrHgtxpwinxH9PPuzfhHqe/Sulfur?node-id=0-1&t=Ov0l2pYVnsxtHlB6-1
 
 
