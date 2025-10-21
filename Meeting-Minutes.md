@@ -42,11 +42,11 @@ Q3) What is blocking you?:
 
 ## Daniel:
 
-Q1) What did you do?:
+Q1) What did you do?: Was sick :(
 
-Q2) What are you going to do?:
+Q2) What are you going to do?: read and understand project part 2 and communicate with team members
 
-Q3) What is blocking you?:
+Q3) What is blocking you?: N/A
 
 
 
@@ -96,8 +96,8 @@ Q3) What is blocking you?:
 
 ## Daniel:
 
-Q1) What did you do?:
+Q1) What did you do?: started planning Admin backlog and UI/storyboard
 
-Q2) What are you going to do?:
+Q2) What are you going to do?: Start finishing backlog, UI/storyboard and object oriented analysis for Admin and help connect Admin/Entrant/Organizer UI/Storyboard.
 
-Q3) What is blocking you?:
+Q3) What is blocking you?: CMPUT 455 Midterm :(?
