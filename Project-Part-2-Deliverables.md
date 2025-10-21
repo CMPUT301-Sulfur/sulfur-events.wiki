@@ -4,10 +4,11 @@
 <img width="495" height="816" alt="FigmaUIDiagram" src="https://github.com/user-attachments/assets/a9a939d0-a532-4941-a3ae-d5759dce27c2" />
 
 Entrant
-<img width="495" height="816" alt="entrant_UI" src="https://github.com/user-attachments/assets/8a6a0260-74c6-4b54-a42a-e756bc9c8099" />
+<img width="515" height="816" alt="entrant_UI" src="https://github.com/user-attachments/assets/8a6a0260-74c6-4b54-a42a-e756bc9c8099" />
 
 Organizer
-<img width="495" height="816" alt="organizer_UI" src="https://github.com/user-attachments/assets/24cac510-e0a6-44b7-88ac-ad88fbf13604" />
+<img width="515" height="816" alt="organizer_UI" src="https://github.com/user-attachments/assets/f61f1887-d812-4f83-aea9-c5171bd6a53b" />
+
 
 Admin
 <img width="816" height="465" alt="admin_UI" src="https://github.com/user-attachments/assets/63055bd0-3ab0-49c7-8e2e-74a9a320be17" />
