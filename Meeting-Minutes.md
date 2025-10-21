@@ -32,13 +32,13 @@ Q2) What are you going to do?:
 
 Q3) What is blocking you?:
 
-## Ahan:
+## Ahaan:
 
-Q1) What did you do?:
+Q1) What did you do?: Attended lab meeting
 
-Q2) What are you going to do?:
+Q2) What are you going to do?: read and understand project part 2
 
-Q3) What is blocking you?:
+Q3) What is blocking you?: nothing
 
 ## Daniel:
 
@@ -80,19 +80,19 @@ Q3) What is blocking you?: Nothing
 
 ## Justin:
 
-Q1) What did you do?:
+Q1) What did you do?: 
 
 Q2) What are you going to do?:
 
-Q3) What is blocking you?:
+Q3) What is blocking you?: 
 
-## Ahan:
+## Ahaan:
 
-Q1) What did you do?:
+Q1) What did you do?: started working on the CRC and UI design for the admin section
 
-Q2) What are you going to do?:
+Q2) What are you going to do?: finish off my UI design and CRC for the admin section and collaborate with my team members to connect admin, organizer, entrant
 
-Q3) What is blocking you?:
+Q3) What is blocking you?: nothing
 
 ## Daniel:
 
