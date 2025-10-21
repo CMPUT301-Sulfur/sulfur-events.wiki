@@ -26,11 +26,11 @@ Q3) What is blocking you?: Nothing
 
 ## Justin:
 
-Q1) What did you do?:
+Q1) What did you do?: Attended the Lab demo then met my Project TA at the end of the lab where we spoke about the expectations for the project.
 
-Q2) What are you going to do?:
+Q2) What are you going to do?: I am going to look over the description of each project part so I can understand what to do in the foreseeable future
 
-Q3) What is blocking you?:
+Q3) What is blocking you?: Nothing
 
 ## Ahaan:
 
@@ -80,11 +80,11 @@ Q3) What is blocking you?: Nothing
 
 ## Justin:
 
-Q1) What did you do?: 
+Q1) What did you do?: Started working on the UI design for the entrants section
 
-Q2) What are you going to do?:
+Q2) What are you going to do?: Finish the UI design for each of the story in the entrants section and collaborated with my other teammates to make sure everything was ok on my end.
 
-Q3) What is blocking you?: 
+Q3) What is blocking you?: Nothing
 
 ## Ahaan:
 
