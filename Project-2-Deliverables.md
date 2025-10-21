@@ -38,3 +38,4 @@ Link: https://www.figma.com/design/NrHgtxpwinxH9PPuzfhHqe/Sulfur?node-id=0-1&t=O
 ![CRC Cards-22](https://github.com/user-attachments/assets/7ef63dd3-fe6d-4d30-a698-9ab7983a32c5)
 ![CRC Cards-23](https://github.com/user-attachments/assets/14bc412c-e98c-4e2a-8fd0-7da1b4407233)
 
+Link: https://docs.google.com/presentation/d/1N1lrADoJpD6s3x4q74l_kAhWUuWGt7tREXlMh3BlL5A/edit?usp=sharing
