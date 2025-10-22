@@ -101,3 +101,55 @@ Q1) What did you do?: started planning Admin backlog and UI/storyboard
 Q2) What are you going to do?: Start finishing backlog, UI/storyboard and object oriented analysis for Admin and help connect Admin/Entrant/Organizer UI/Storyboard.
 
 Q3) What is blocking you?: CMPUT 455 Midterm :(?
+
+
+
+# **Meeting 3: October 21st**
+
+## Aarman:
+
+Q1) What did you do?:
+
+Q2) What are you going to do?:
+
+Q3) What is blocking you?:
+
+## Bader:
+
+Q1) What did you do?:
+
+Q2) What are you going to do?:
+
+Q3) What is blocking you?:
+
+## Adharsh:
+
+Q1) What did you do?:
+
+Q2) What are you going to do?:
+
+Q3) What is blocking you?:
+
+## Justin:
+
+Q1) What did you do?:
+
+Q2) What are you going to do?:
+
+Q3) What is blocking you?:
+
+## Ahaan:
+
+Q1) What did you do?:
+
+Q2) What are you going to do?:
+
+Q3) What is blocking you?:
+
+## Daniel:
+
+Q1) What did you do?:
+
+Q2) What are you going to do?:
+
+Q3) What is blocking you?:
