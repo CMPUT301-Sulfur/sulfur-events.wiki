@@ -116,11 +116,11 @@ Q3) What is blocking you?:
 
 ## Bader:
 
-Q1) What did you do?:
+Q1) What did you do?: Added all GitHub issues to the project backlog
 
-Q2) What are you going to do?:
+Q2) What are you going to do?: Decide on a split of the issues between group members
 
-Q3) What is blocking you?:
+Q3) What is blocking you?: The group needs to get together to decide on the split
 
 ## Adharsh:
 
