@@ -132,11 +132,11 @@ Q3) What is blocking you?: CMPUT 229 Midterm part 2
 
 ## Justin:
 
-Q1) What did you do?:
+Q1) What did you do?: Met with my TA and discussed how project part 2 was for me and my group members
 
-Q2) What are you going to do?:
+Q2) What are you going to do?: I'm going to complete the Project Part 2 Feedback Form and discuss the early planning stages with my group members for Project Part 3.
 
-Q3) What is blocking you?:
+Q3) What is blocking you?: Nothing
 
 ## Ahaan:
 
