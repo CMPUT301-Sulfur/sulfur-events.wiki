@@ -128,7 +128,7 @@ Q1) What did you do?: started the planning the Organizer section of this
 
 Q2) What are you going to do?: currently still planning/programming The organizer section of this project 
 
-Q3) What is blocking you?: CMPUT 229 Midterm part 2 
+Q3) What is blocking you?:nothing 
 
 ## Justin:
 
