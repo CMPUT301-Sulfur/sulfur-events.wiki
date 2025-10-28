@@ -124,11 +124,11 @@ Q3) What is blocking you?: The group needs to get together to decide on the spli
 
 ## Adharsh:
 
-Q1) What did you do?:
+Q1) What did you do?: started the planning the Organizer section of this  
 
-Q2) What are you going to do?:
+Q2) What are you going to do?: currently still planning/programming The organizer section of this project 
 
-Q3) What is blocking you?:
+Q3) What is blocking you?: CMPUT 229 Midterm part 2 
 
 ## Justin:
 
