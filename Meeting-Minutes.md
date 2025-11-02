@@ -108,11 +108,11 @@ Q3) What is blocking you?: CMPUT 455 Midterm :(?
 
 ## Aarman:
 
-Q1) What did you do?:
+Q1) What did you do?: Completed Project Part 2
 
-Q2) What are you going to do?:
+Q2) What are you going to do?: Begin assigning user stories for group members to implement
 
-Q3) What is blocking you?:
+Q3) What is blocking you?: Nothing
 
 ## Bader:
 
@@ -137,6 +137,57 @@ Q1) What did you do?: Met with my TA and discussed how project part 2 was for me
 Q2) What are you going to do?: I'm going to complete the Project Part 2 Feedback Form and discuss the early planning stages with my group members for Project Part 3.
 
 Q3) What is blocking you?: Nothing
+
+## Ahaan:
+
+Q1) What did you do?:
+
+Q2) What are you going to do?:
+
+Q3) What is blocking you?:
+
+## Daniel:
+
+Q1) What did you do?:
+
+Q2) What are you going to do?:
+
+Q3) What is blocking you?:
+
+
+# **Meeting 4: October 28th**
+
+## Aarman:
+
+Q1) What did you do?:
+
+Q2) What are you going to do?:
+
+Q3) What is blocking you?:
+
+## Bader:
+
+Q1) What did you do?: 
+
+Q2) What are you going to do?: 
+
+Q3) What is blocking you?: 
+
+## Adharsh:
+
+Q1) What did you do?:  
+
+Q2) What are you going to do?: 
+
+Q3) What is blocking you?:
+
+## Justin:
+
+Q1) What did you do?: 
+
+Q2) What are you going to do?: 
+
+Q3) What is blocking you?: 
 
 ## Ahaan:
 
