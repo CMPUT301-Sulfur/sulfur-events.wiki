@@ -175,11 +175,11 @@ Q3) What is blocking you?: Nothing
 
 ## Adharsh:
 
-Q1) What did you do?:  
+Q1) What did you do?: Made the Main/Organizer Activity page, focuesed on the design of Organizer Activity 
 
-Q2) What are you going to do?: 
+Q2) What are you going to do?: Working on Creating event and the QR code 
 
-Q3) What is blocking you?:
+Q3) What is blocking you?: Nothing
 
 ## Justin:
 
