@@ -167,11 +167,11 @@ Q3) What is blocking you?:
 
 ## Bader:
 
-Q1) What did you do?: 
+Q1) What did you do?: Team and I agreed on a split for user stories
 
-Q2) What are you going to do?: 
+Q2) What are you going to do?: Working on my 4 user stories for Admin that we agreed on
 
-Q3) What is blocking you?: 
+Q3) What is blocking you?: Nothing
 
 ## Adharsh:
 
