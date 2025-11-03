@@ -183,11 +183,11 @@ Q3) What is blocking you?: Nothing
 
 ## Justin:
 
-Q1) What did you do?: 
+Q1) What did you do?: Working on the entrants part of the project and deciding how we are going to split each user stories.
 
-Q2) What are you going to do?: 
+Q2) What are you going to do?: Working mainly on the waiting list component like; join, leave and view entrants in the waiting list and so on.
 
-Q3) What is blocking you?: 
+Q3) What is blocking you?: Nothing
 
 ## Ahaan:
 
