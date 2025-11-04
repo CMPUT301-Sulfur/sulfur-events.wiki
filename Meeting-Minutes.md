@@ -140,11 +140,11 @@ Q3) What is blocking you?: Nothing
 
 ## Ahaan:
 
-Q1) What did you do?:
+Q1) What did you do?: attended the lab, had a discussion with my TA regarding project part 2 
 
-Q2) What are you going to do?:
+Q2) What are you going to do?: divide the work equally amongst team member and start working on project part 3
 
-Q3) What is blocking you?:
+Q3) What is blocking you?: nothing 
 
 ## Daniel:
 
@@ -191,15 +191,15 @@ Q3) What is blocking you?: Nothing
 
 ## Ahaan:
 
-Q1) What did you do?:
+Q1) What did you do?: started working on US 01.04.01
 
-Q2) What are you going to do?:
+Q2) What are you going to do?: finish off US 01.04.01, and start working on US 01.04.02, US 01.05.02, US 01.05.03
 
-Q3) What is blocking you?:
+Q3) What is blocking you?: nothing
 
 ## Daniel:
 
-Q1) What did you do?:
+Q1) What did you do?: 
 
 Q2) What are you going to do?:
 
