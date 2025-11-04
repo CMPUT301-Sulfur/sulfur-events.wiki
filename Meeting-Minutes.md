@@ -148,11 +148,11 @@ Q3) What is blocking you?: nothing
 
 ## Daniel:
 
-Q1) What did you do?:
+Q1) What did you do?: Attend Lab and discuss Project part 2 and expectations for part 3
 
-Q2) What are you going to do?:
+Q2) What are you going to do?: Try to facilitate time and effort towards completion of part 3 
 
-Q3) What is blocking you?:
+Q3) What is blocking you?: nothing
 
 
 # **Meeting 4: October 28th**
@@ -199,8 +199,8 @@ Q3) What is blocking you?: nothing
 
 ## Daniel:
 
-Q1) What did you do?: 
+Q1) What did you do?: Planning on working on part 3
 
-Q2) What are you going to do?:
+Q2) What are you going to do?: work on it
 
-Q3) What is blocking you?:
+Q3) What is blocking you?: nothing
