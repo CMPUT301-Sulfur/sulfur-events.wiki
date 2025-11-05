@@ -159,11 +159,11 @@ Q3) What is blocking you?: nothing
 
 ## Aarman:
 
-Q1) What did you do?:
+Q1) What did you do?: Agreed on split for user stories to be completed for Project Part 3
 
-Q2) What are you going to do?:
+Q2) What are you going to do?: Complete the User Login Portion
 
-Q3) What is blocking you?:
+Q3) What is blocking you?: Nothing
 
 ## Bader:
 
