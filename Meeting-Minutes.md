@@ -209,11 +209,11 @@ Q3) What is blocking you?: nothing
 
 ## Aarman:
 
-Q1) What did you do?: 
+Q1) What did you do?: Completed User Stories 01.02.01, 01.02.02, 01.07.01
 
-Q2) What are you going to do?: 
+Q2) What are you going to do?: Complete User Story 01.06.02
 
-Q3) What is blocking you?:
+Q3) What is blocking you?: Completion of User Stories US 01.01.01, 01.01.02, 01.01.03
 
 ## Bader:
 
