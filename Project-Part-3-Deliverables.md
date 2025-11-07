@@ -1,6 +1,6 @@
 # Figma Diagram
 
-<img width="798" height="661" alt="Screenshot 2025-11-07 at 3 23 19 PM" src="https://github.com/user-attachments/assets/fdc330dc-c78d-4611-b5c2-93d530f42fe7" />
+<img width="946" height="773" alt="Screenshot 2025-11-07 at 4 20 41 PM" src="https://github.com/user-attachments/assets/e57bc22d-284a-413f-aad4-be0eb59e4161" />
 
 Link: https://www.figma.com/design/NrHgtxpwinxH9PPuzfhHqe/Sulfur?node-id=0-1&p=f&t=rtgDhvnyPKDpZhNn-0
 
