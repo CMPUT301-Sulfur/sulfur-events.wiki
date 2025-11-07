@@ -241,11 +241,11 @@ Q3) What is blocking you?:
 
 ## Ahaan:
 
-Q1) What did you do?: 
+Q1) What did you do?: completed US 01.04.01
 
-Q2) What are you going to do?: 
+Q2) What are you going to do?: finish off US 01.04.02, US 01.05.02, US 01.05.03
 
-Q3) What is blocking you?: 
+Q3) What is blocking you?: nothing
 
 ## Daniel:
 
