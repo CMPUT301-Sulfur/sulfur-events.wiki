@@ -217,11 +217,11 @@ Q3) What is blocking you?: Completion of User Stories US 01.01.01, 01.01.02, 01.
 
 ## Bader:
 
-Q1) What did you do?: 
+Q1) What did you do?: Completed User Stories 03.01.01, 03.02.01, 03.04.01
 
-Q2) What are you going to do?: 
+Q2) What are you going to do?: Finish off 03.06.01
 
-Q3) What is blocking you?: 
+Q3) What is blocking you?: Nothing
 
 ## Adharsh:
 
