@@ -237,11 +237,11 @@ Q3) What is blocking you?: Nothing
 
 ## Justin:
 
-Q1) What did you do?: 
+Q1) What did you do?: Implemented User Stories: US 01.01.01, US 01.01.02, US 01.01.03, US 01.05.04, US 01.05.05
 
-Q2) What are you going to do?: 
+Q2) What are you going to do?: Complete the Figma
 
-Q3) What is blocking you?: 
+Q3) What is blocking you?: Nothing
 
 ## Ahaan:
 
