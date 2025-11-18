@@ -225,11 +225,15 @@ Q3) What is blocking you?: Nothing
 
 ## Adharsh:
 
-Q1) What did you do?:
+Q1) What did you do?: Implemented and Completed User Stories 
+    US 02.01.04 – Set registration period
+    US 02.05.02 – Set sample size
+    US 02.04.01 – Upload event poster
+    US 02.06.01 – View list of chosen entrants
 
-Q2) What are you going to do?: 
+Q2) What are you going to do?: Implement and Complete Next set of User stories
 
-Q3) What is blocking you?: 
+Q3) What is blocking you?: Nothing
 
 ## Justin:
 
