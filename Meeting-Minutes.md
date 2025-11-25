@@ -253,11 +253,11 @@ Q3) What is blocking you?: nothing
 
 ## Daniel:
 
-Q1) What did you do?: 
+Q1) What did you do?: finished waiting list and etc
 
-Q2) What are you going to do?: 
+Q2) What are you going to do?: work on rest of user stories
 
-Q3) What is blocking you?: 
+Q3) What is blocking you?: nothing
 
 
 # **Meeting 5: November 18th**
