@@ -280,11 +280,14 @@ Q3) What is blocking you?:
 
 ## Adharsh:
 
-Q1) What did you do?:  
+Q1) What did you do?: Finished up 
+US 02.01.01 — Create event & generate QR
+US 02.04.02 - Update event poster
+US 02.06.05 - Export final list as csv
 
-Q2) What are you going to do?: 
+Q2) What are you going to do?: Fix registration then work on UI
 
-Q3) What is blocking you?: 
+Q3) What is blocking you?: nothing
 
 ## Justin:
 
