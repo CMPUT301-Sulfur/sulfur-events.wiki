@@ -272,11 +272,11 @@ Q3) What is blocking you?:
 
 ## Bader:
 
-Q1) What did you do?: 
+Q1) What did you do?: Finished the QR stuff. User can now scan QR and is directed to the info page for an event. This is done via a real phone
 
-Q2) What are you going to do?: 
+Q2) What are you going to do?: Work on UI
 
-Q3) What is blocking you?: 
+Q3) What is blocking you?: Nothing
 
 ## Adharsh:
 
