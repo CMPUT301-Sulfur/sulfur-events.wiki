@@ -264,11 +264,12 @@ Q3) What is blocking you?: nothing
 
 ## Aarman:
 
-Q1) What did you do?: 
+Q1) What did you do?: Completed user story US 01.02.04 — Delete profile
 
-Q2) What are you going to do?: 
+Q2) What are you going to do?: To complete user stories US 02.02.03 Enable/disable geolocation requirement and
+US 02.02.02 Map of entrant join locations
 
-Q3) What is blocking you?: 
+Q3) What is blocking you?: Nothing
 
 ## Bader:
 
@@ -318,11 +319,12 @@ Q3) What is blocking you?: nothing
 
 ## Aarman:
 
-Q1) What did you do?: 
+Q1) What did you do?: Completed user stories US 02.02.03 Enable/disable geolocation requirement and
+US 02.02.02 Map of entrant join locations
 
-Q2) What are you going to do?: 
+Q2) What are you going to do?: Fix the UI for login and updates to the profile
 
-Q3) What is blocking you?: 
+Q3) What is blocking you?: Nothing
 
 ## Bader:
 
