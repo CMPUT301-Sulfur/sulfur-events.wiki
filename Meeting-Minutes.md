@@ -205,7 +205,7 @@ Q2) What are you going to do?: work on it
 
 Q3) What is blocking you?: nothing
 
-# **Meeting 4: November 4th**
+# **Meeting 5: November 4th**
 
 ## Aarman:
 
@@ -260,7 +260,7 @@ Q2) What are you going to do?: work on rest of user stories
 Q3) What is blocking you?: nothing
 
 
-# **Meeting 5: November 18th**
+# **Meeting 6: November 18th**
 
 ## Aarman:
 
@@ -312,5 +312,56 @@ Q1) What did you do?: Finished cancelled entrants, limit waiting list(optionaly)
 Q2) What are you going to do?: UI
 
 Q3) What is blocking you?: nothing
+
+
+# **Meeting 7: November 25th**
+
+## Aarman:
+
+Q1) What did you do?: 
+
+Q2) What are you going to do?: 
+
+Q3) What is blocking you?: 
+
+## Bader:
+
+Q1) What did you do?: 
+
+Q2) What are you going to do?: 
+
+Q3) What is blocking you?:
+
+## Adharsh:
+
+Q1) What did you do?: 
+
+Q2) What are you going to do?: 
+
+Q3) What is blocking you?: 
+
+## Justin:
+
+Q1) What did you do?: 
+
+Q2) What are you going to do?: 
+
+Q3) What is blocking you?: 
+
+## Ahaan:
+
+Q1) What did you do?: 
+
+Q2) What are you going to do?: 
+
+Q3) What is blocking you?: 
+
+## Daniel:
+
+Q1) What did you do?: 
+
+Q2) What are you going to do?: 
+
+Q3) What is blocking you?: 
 
 
