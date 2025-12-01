@@ -328,11 +328,11 @@ Q3) What is blocking you?: Nothing
 
 ## Bader:
 
-Q1) What did you do?: 
+Q1) What did you do?: I finished all admin user stories, wrote tests and java docs for them too
 
-Q2) What are you going to do?: 
+Q2) What are you going to do?: Go over all user stories and confirm with my group members that they've finished their parts; clean up what needs to be cleaned up.
 
-Q3) What is blocking you?:
+Q3) What is blocking you?: Nothing
 
 ## Adharsh:
 
