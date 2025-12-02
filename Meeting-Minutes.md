@@ -336,11 +336,11 @@ Q3) What is blocking you?: Nothing
 
 ## Adharsh:
 
-Q1) What did you do?: 
+Q1) What did you do?: Finished the left over User stories.
 
-Q2) What are you going to do?: 
+Q2) What are you going to do?: Check over the code and clean up as well as check java docs.
 
-Q3) What is blocking you?: 
+Q3) What is blocking you?: Nothing
 
 ## Justin:
 
