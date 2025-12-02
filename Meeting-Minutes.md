@@ -360,10 +360,10 @@ Q3) What is blocking you?: Nothing
 
 ## Daniel:
 
-Q1) What did you do?: 
+Q1) What did you do?: Finished off all my user stories, fixed certain issues and bugs with notifications, registration and more
 
-Q2) What are you going to do?: 
+Q2) What are you going to do?: test files
 
-Q3) What is blocking you?: 
+Q3) What is blocking you?: nothing
 
 
