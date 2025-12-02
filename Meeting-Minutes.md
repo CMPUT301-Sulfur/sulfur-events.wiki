@@ -300,11 +300,11 @@ Q3) What is blocking you?: nothing
 
 ## Ahaan:
 
-Q1) What did you do?: 
+Q1) What did you do?: Divided parts equally for project part 4
 
-Q2) What are you going to do?: 
+Q2) What are you going to do?: Work on US 01.04.03, US 02.07.03, US 02.07.02, US 02.07.01
 
-Q3) What is blocking you?: 
+Q3) What is blocking you?: Nothing
 
 ## Daniel:
 
@@ -352,11 +352,11 @@ Q3) What is blocking you?: Nothing
 
 ## Ahaan:
 
-Q1) What did you do?: 
+Q1) What did you do?: Completed US 01.04.03, US 02.07.03
 
-Q2) What are you going to do?: 
+Q2) What are you going to do?: Work on US 02.07.02, US 02.07.01
 
-Q3) What is blocking you?: 
+Q3) What is blocking you?: Nothing
 
 ## Daniel:
 
