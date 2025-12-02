@@ -292,11 +292,11 @@ Q3) What is blocking you?: nothing
 
 ## Justin:
 
-Q1) What did you do?: 
+Q1) What did you do?: Discuss the parts for Project Part 4
 
-Q2) What are you going to do?: 
+Q2) What are you going to do?: Work on the Figma
 
-Q3) What is blocking you?: 
+Q3) What is blocking you?: nothing
 
 ## Ahaan:
 
@@ -344,11 +344,11 @@ Q3) What is blocking you?: Nothing
 
 ## Justin:
 
-Q1) What did you do?: 
+Q1) What did you do?: Complete the UML, filter events and entrant history
 
-Q2) What are you going to do?: 
+Q2) What are you going to do?: Do all the java docs
 
-Q3) What is blocking you?: 
+Q3) What is blocking you?: Nothing
 
 ## Ahaan:
 
