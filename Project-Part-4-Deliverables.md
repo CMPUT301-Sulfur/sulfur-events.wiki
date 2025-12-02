@@ -12,3 +12,4 @@ Link: https://www.figma.com/design/NrHgtxpwinxH9PPuzfhHqe/Sulfur?node-id=0-1&p=f
 
 
 # UML Diagram
+https://app.diagrams.net/#G194k6fw4a20aRXgGLKJDdtKD4VcvmGDC5#%7B%22pageId%22%3A%22MCXqFlBUNREBI1auFXh0%22%7D
